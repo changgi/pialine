@@ -533,7 +533,7 @@ footer { padding: 40px 0 34px; background: #ebe6d8; border-top: 1px solid var(--
 .axis__name { font-weight: 700; color: var(--ink-2); word-break: keep-all; hyphens: none; line-height: 1.2; }
 .axis__name { overflow-wrap: anywhere; }
 .axis__track { height: 10px; border-radius: 999px; background: var(--rule-2); overflow: hidden; }
-.axis__track i { display: block; height: 100%; border-radius: 999px; background: linear-gradient(90deg, var(--navy), #6f5a86); }
+.axis__track i { display: block; height: 100%; border-radius: 999px; background: linear-gradient(90deg, var(--navy), var(--navy-2)); }
 .axis[data-on="0"] .axis__track i { background: var(--signal); opacity: 0.55; }
 .axis__val { font: 600 12px/1.4 var(--mono); color: var(--muted); text-align: right; }
 .axis[data-on="0"] .axis__val { color: var(--signal); }
@@ -946,7 +946,7 @@ select.text-input { width: 118px; }
 .fbar { display: grid; grid-template-columns: 84px minmax(0, 1fr) 78px; gap: 10px; align-items: center; min-height: 32px; font-size: 13.5px; }
 .fbar__name { font-weight: 700; color: var(--ink-2); }
 .fbar__track { height: 8px; border-radius: 999px; background: var(--rule-2); overflow: hidden; }
-.fbar__track i { display: block; height: 100%; border-radius: 999px; background: linear-gradient(90deg, var(--navy), #6f5a86); }
+.fbar__track i { display: block; height: 100%; border-radius: 999px; background: linear-gradient(90deg, var(--navy), var(--navy-2)); }
 .fbar[data-on="1"] .fbar__track i { background: var(--signal); opacity: 0.6; }
 .fbar__val { font: 600 11.5px/1.4 var(--mono); color: var(--muted); text-align: right; }
 .fbar[data-on="1"] .fbar__val { color: var(--signal); }
