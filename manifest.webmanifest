@@ -1,0 +1,22 @@
+{
+  "name": "pialine",
+  "short_name": "Pialine",
+  "description": "개인정보 영향평가 대장에서 대상과 시점을 여덟 신호로 판정합니다.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f4f1e7",
+  "theme_color": "#223a5e",
+  "lang": "ko",
+  "icons": [
+    {
+      "src": "assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

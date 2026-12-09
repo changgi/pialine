@@ -1,0 +1,13 @@
+{
+  "name": "pialine",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Pialine — 개인정보 영향평가 대장에서 대상·시점·평가서 항목·위험요인·평가기관·제출을 여덟 신호로 판정하는 정적 도구 (KO/EN, 전송 0)",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test tests/pialine.test.js",
+    "e2e": "python3 scripts/e2e_check.py",
+    "check": "python3 harness/check.py"
+  }
+}
